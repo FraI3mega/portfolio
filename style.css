@@ -41,7 +41,7 @@
 
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
@@ -51,14 +51,14 @@ body {
 
 h1 {
     font-weight: 700;
-    font-size: 250%;
+    font-size: 300%;
 }
 
 h2 {
     font-family: "IBM Plex Serif", serif;
     font-weight: 600;
     text-align: center;
-    font-size: 200%;
+    font-size: 225%;
 }
 
 h3 {
@@ -98,6 +98,11 @@ article {
     text-align: left;
 }
 
+#hero h1,
+h2 {
+    margin: 0;
+}
+
 img {
     flex-shrink: 2;
     margin: 10px;
@@ -110,7 +115,7 @@ img {
 }
 
 .back {
-    background: linear-gradient(color-mix(in oklch, var(--frosted-blue) 95%, black),var(--frosted-blue))
+    background: linear-gradient(color-mix(in oklch, var(--frosted-blue) 95%, black), var(--frosted-blue))
 }
 
 .section-title {
@@ -121,7 +126,7 @@ img {
 .section-vertical {
     display: flex;
     flex-direction: column;
-    flex: 2 1 300px; 
+    flex: 2 1 300px;
 }
 
 #personal-data-wrapper {
@@ -137,5 +142,5 @@ img {
 .personal-data-tile img {
     height: 50px;
     float: left;
-    padding: 0;
+    margin: 5px;
 }
