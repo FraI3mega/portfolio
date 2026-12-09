@@ -228,7 +228,7 @@ section#skills article>h3 {
     height: 20px;
     border-radius: 3px;
     background: var(--ice-mist);
-    overflow: hidden;
+    /* overflow: hidden; */
     margin-inline: auto;
 }
 
