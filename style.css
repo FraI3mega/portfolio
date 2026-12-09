@@ -201,3 +201,39 @@ section#projects article {
     text-align: center;
     flex: 1 1 300px;
 }
+
+section#skills {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 15px;
+
+}
+
+section#skills article {
+    text-align: center;
+    background-color: var(--smart-blue);
+    border-radius: 10px;
+    text-align: center;
+    flex: 1 1 200px;
+    padding: 5px;
+}
+
+section#skills article>h3 {
+    margin-bottom: 0;
+}
+
+.bar {
+    width: 80%;
+    height: 20px;
+    border-radius: 3px;
+    background: var(--ice-mist);
+    overflow: hidden;
+    margin-inline: auto;
+}
+
+.bar>span {
+    display: block;
+    height: 100%;
+    background: var(--navy-electric);
+}
