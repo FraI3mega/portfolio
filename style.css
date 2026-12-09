@@ -43,6 +43,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 3.5rem;
 }
 
 body {
@@ -201,7 +202,10 @@ section#projects {
 
 section#projects article {
     text-align: center;
+    border-radius: 10px;
+    padding: 5px;
     flex: 1 1 300px;
+    background-color: var(--ice-mist);
 }
 
 section#skills {
